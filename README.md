@@ -1,4 +1,4 @@
-# Portfolio - Emandoyesus Tesfaye
+⁹# Portfolio - Emandoyesus Tesfaye
 🚀 Full-stack Developer | Building clarity through code 
 
 **Welcome to my personal portfolio!**
@@ -9,7 +9,7 @@ I specialize in React, Node.js, Express, and database integration.
 ## 🌐 Live Demo
 Check out the live portfolio here: https://emando-portfolio.vercel.app
 
-not currently available !!!
+It is not currently available !!!
 
 **Repository Structure**
 - **Backend**: `backend/` — server source, models, controllers, routes, migration and seed scripts.
